@@ -36,7 +36,7 @@ export default function IntroScreen({ onNext, onStartMusic }) {
             }}
           >
             <Gift size={20} />
-            Start the surprise
+            Click for Surprise
           </GradientButton>
         </div>
       </div>
